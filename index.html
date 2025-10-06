@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Beserra Tech — Verificação de Acesso (Meta)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Beserra Tech — Empresa provedora de tecnologia. Detalhes sobre uso de dados da plataforma Meta e como nossos clientes utilizam nossos serviços." />
+  <meta property="og:title" content="Beserra Tech — Verificação de Acesso (Meta)" />
+  <meta property="og:description" content="Informações exigidas pela Meta para provedores de tecnologia: uso de dados da plataforma e casos de uso dos clientes." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root { --fg:#101828; --muted:#475467; --bg:#fff; --accent:#155EEF; --card:#F9FAFB; }
+    *{box-sizing:border-box} body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial;color:var(--fg);background:var(--bg)}
+    header{padding:40px 20px;background:linear-gradient(180deg,#eef4ff,transparent)}
+    .container{max-width:960px;margin:0 auto;padding:0 20px}
+    h1{margin:0 0 8px;font-size:28px}
+    h2{margin:28px 0 8px;font-size:20px}
+    p,li{color:var(--muted)}
+    .card{background:var(--card);border:1px solid #eaecf0;border-radius:12px;padding:20px;margin:18px 0}
+    code, pre {background:#f4f4f5;border-radius:6px;padding:2px 6px}
+    footer{padding:32px 20px;border-top:1px solid #eaecf0;margin-top:32px;font-size:14px;color:var(--muted)}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    ul{margin:8px 0 16px 20px}
+    .small{font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Beserra Tech — Provedora de Tecnologia</h1>
+      <p class="small">Documento de referência para verificação de acesso na Meta (WhatsApp Business API, Messenger, Instagram Messaging).</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Sobre a Beserra Tech</h2>
+      <p>A Beserra Tech é uma consultoria em soluções digitais que projeta, integra e opera fluxos de comunicação conversacional para empresas usando os recursos oficiais da Meta. Atuamos com integrações a plataformas corporativas (ex.: Microsoft Power Platform, Azure, Dynamics 365, SAP) e práticas de segurança e privacidade alinhadas às políticas da Meta e à LGPD.</p>
+    </section>
+
+    <section class="card" id="uso-dados">
+      <h2>1) Como usamos os dados da plataforma da Meta</h2>
+      <p>Utilizamos os dados expostos pela plataforma (por exemplo: identificadores de conversas, mensagens, metadados de entrega/engajamento e perfis autorizados) exclusivamente para habilitar serviços em nome dos nossos clientes, nos seguintes cenários:</p>
+      <ul>
+        <li><strong>Atendimento automatizado e híbrido</strong> (chatbots, handoff para atendente) com roteamento e histórico.</li>
+        <li><strong>Notificações transacionais</strong> (confirmações de pedido, lembretes, avisos operacionais) com templates aprovados.</li>
+        <li><strong>Relatórios e métricas</strong> de performance de atendimento e campanhas (tempo de resposta, taxa de entrega/leitura).</li>
+        <li><strong>Integrações</strong> com CRM/ERP/Service Desk (ex.: criação de tickets, atualização de cadastros e pedidos).</li>
+      </ul>
+      <p>Os dados são tratados conforme consentimentos e bases legais definidos pelo cliente, com <strong>retenção mínima necessária</strong>, <strong>controle de acesso</strong>, <strong>criptografia em trânsito</strong> e aderência às <a href="https://www.facebook.com/business/platform/policies" target="_blank" rel="noopener">políticas da plataforma</a>.</p>
+    </section>
+
+    <section class="card" id="uso-clientes">
+      <h2>2) Como os clientes usam nossos produtos/serviços</h2>
+      <ul>
+        <li><strong>Atendimento ao cliente</strong> via WhatsApp/Messenger, com respostas rápidas, catálogos, agendamentos e pós-venda.</li>
+        <li><strong>Marketing conversacional</strong> com campanhas segmentadas e jornada interativa.</li>
+        <li><strong>Automação de processos</strong> (ex.: agendar visita, acompanhar pedido, enviar comprovantes e relatórios).</li>
+        <li><strong>Coleta de feedback</strong> e pesquisas de satisfação, transformando conversas em insights de negócio.</li>
+        <li><strong>Operação em escala</strong> com múltiplos atendentes, SLAs e métricas consolidadas.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="privacidade">
+      <h2>Privacidade e Segurança</h2>
+      <ul>
+        <li>Uso dos dados <strong>somente em nome do cliente</strong> e de acordo com contratos e finalidade declarada.</li>
+        <li><strong>Mínima retenção</strong> e descarte seguro; logs técnicos mantidos apenas para operação e auditoria.</li>
+        <li><strong>Segurança</strong>: segregação por cliente, controle de acesso por papéis, criptografia em trânsito, revisões periódicas.</li>
+        <li><strong>Direitos do titular</strong>: suporte para acesso, correção e eliminação de dados conforme LGPD.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="contato">
+      <h2>Contato</h2>
+      <p><strong>Empresa:</strong> Beserra Tech</p>
+      <p><strong>E-mail:</strong> contato@beserratech.com (ajuste para o seu e-mail oficial)</p>
+      <p><strong>Endereço:</strong> (adicione seu endereço comercial ou cidade/UF)</p>
+      <p><strong>Suporte:</strong> Horário comercial (BRT). Resposta média: 1–2 dias úteis.</p>
+    </section>
+
+    <section class="card small">
+      <p><strong>Última atualização:</strong> <span id="last-updated"></span></p>
+      <script>document.getElementById('last-updated').textContent = new Date().toISOString().slice(0,10);</script>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="y"></span> Beserra Tech — Todos os direitos reservados.
+      <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+    </div>
+  </footer>
+</body>
+</html>
